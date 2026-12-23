@@ -1,0 +1,88 @@
+{
+  "id": "how-ai-actually-thinks-demo",
+  "title": "How AI Actually Thinks: From Words to Predictions",
+  "description": "Inside a modern AI model: how your words get split into tokens, transformed into numbers, passed through attention and neural layers, and turned into probability scores for the very next word.\n\n#ai #machinelearning #neuralnetworks #technology #animation #explained",
+  "tags": ["artificial intelligence", "how ai works", "neural networks", "llm", "tokens", "machine learning", "animation", "explained"],
+  "category": "Computer Science & AI",
+  "environment": "neural_nebula",
+  "voice": "en-US-AndrewNeural",
+  "scenes": [
+    {
+      "type": "chapter_hero",
+      "environment": "neural_nebula",
+      "badge": "DEEP DIVE",
+      "headline": "HOW AI\nACTUALLY THINKS",
+      "subline": "From a simple question on your phone to a predicted answer.",
+      "narration": "Every time you ask an AI a question, your words race across the internet into a giant building full of specialized machines. What happens inside feels like magic—until you see the simple math underneath.",
+      "color": "primary",
+      "pause": 0.25
+    },
+    {
+      "type": "token_splitter",
+      "environment": "quantum_grid",
+      "kicker": "CHAPTER 01",
+      "title": "YOUR WORDS BECOME NUMBERS",
+      "sentence": "Why is the sky blue?",
+      "tokens": ["Why", "is", "the", "sky", "blue", "?"],
+      "token_ids": [5195, 318, 262, 6766, 4171, 30],
+      "narration": "First, the model cannot read English like a human. So it chops your sentence into small chunks called tokens—and immediately converts every single token into a unique ID number.",
+      "color": "primary",
+      "pause": 0.22
+    },
+    {
+      "type": "neural_layers",
+      "environment": "neural_nebula",
+      "kicker": "CHAPTER 02",
+      "title": "LAYERS OF ATTENTION",
+      "layers": [4, 6, 6, 3],
+      "layer_labels": ["TOKENS", "ATTENTION", "CONTEXT", "SCORES"],
+      "narration": "Next, those numbers flow through dozens of stacked neural layers. Using attention, every word looks at every other word at the same time to figure out relationships, tone, and meaning.",
+      "color": "secondary",
+      "pause": 0.22
+    },
+    {
+      "type": "probability_bars",
+      "environment": "aurora_sky",
+      "kicker": "CHAPTER 03",
+      "title": "SCORING THE NEXT WORD",
+      "items": [
+        {"label": "Rayleigh", "pct": 68},
+        {"label": "because", "pct": 19},
+        {"label": "sunlight", "pct": 9},
+        {"label": "molecules", "pct": 4}
+      ],
+      "narration": "At the final layer, the model scores every word in its entire vocabulary. It picks one high-scoring word—and then feeds the entire sentence right back in to predict the next one.",
+      "color": "primary",
+      "pause": 0.22
+    },
+    {
+      "type": "concept_pipeline",
+      "environment": "amber_studio",
+      "kicker": "CHAPTER 04",
+      "title": "THE FULL LOOP",
+      "stages": [
+        {"title": "PROMPT", "detail": "Your raw text input"},
+        {"title": "TOKENS", "detail": "Split into IDs & vectors"},
+        {"title": "LAYERS", "detail": "Attention finds meaning"},
+        {"title": "PREDICT", "detail": "Next best token wins"}
+      ],
+      "narration": "That entire pipeline runs over and over again, one token at a time, fast enough to feel like a live conversation.",
+      "color": "primary",
+      "pause": 0.22
+    },
+    {
+      "type": "takeaway_grid",
+      "environment": "quantum_grid",
+      "kicker": "SUMMARY",
+      "title": "WHAT TO REMEMBER",
+      "cards": [
+        {"headline": "TOKENS, NOT WORDS", "detail": "Language becomes numeric vectors first"},
+        {"headline": "LEARNED BY GUESSING", "detail": "Weights trained across trillions of examples"},
+        {"headline": "FAST PREDICTION", "detail": "It calculates the most likely next piece"}
+      ],
+      "narration": "Modern AI doesn't think the way you do. It uses billions of learned numbers to predict the most likely next word—very, very fast.",
+      "color": "primary",
+      "pause": 0.45
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "deep-ocean-mariana-trench-demo",
+  "title": "What Actually Happens at the Bottom of the Ocean?",
+  "description": "Dive 11 kilometers below sea level into the Mariana Trench: crushing water pressure, total darkness, bizarre deep-sea life, and the few expeditions that survived.\n\n#ocean #science #marianatrench #nature #deepsea #animation #explained",
+  "tags": ["mariana trench", "deep ocean", "ocean pressure", "challenger deep", "science", "nature", "animation", "explained"],
+  "category": "Earth, Oceans & Weather",
+  "environment": "ocean_depth",
+  "voice": "en-US-AndrewNeural",
+  "scenes": [
+    {
+      "type": "chapter_hero",
+      "environment": "ocean_depth",
+      "badge": "OCEAN DESCENT",
+      "headline": "BOTTOM OF\nTHE OCEAN",
+      "subline": "Eleven kilometers down, Earth feels like an alien planet.",
+      "narration": "More than seventy percent of Earth is covered by water—yet the deepest corner of the ocean is darker, colder, and harder to reach than the surface of the Moon.",
+      "color": "primary",
+      "pause": 0.25
+    },
+    {
+      "type": "big_stat",
+      "environment": "ocean_depth",
+      "kicker": "CHALLENGER DEEP",
+      "title": "DEPTH BELOW SEA LEVEL",
+      "number": 10984,
+      "unit": "METERS DEEP",
+      "points": [
+        "Deeper than Mount Everest is tall",
+        "Zero sunlight reaches below 1,000 m",
+        "Water stays near freezing at 1–4 °C"
+      ],
+      "narration": "At the bottom of the Mariana Trench sits Challenger Deep—nearly eleven kilometers straight down. If you dropped Mount Everest inside, its peak would still sit under two kilometers of water.",
+      "color": "primary",
+      "pause": 0.22
+    },
+    {
+      "type": "split_compare",
+      "environment": "crimson_lab",
+      "kicker": "CRUSHING FORCE",
+      "title": "SURFACE VS THE ABYSS",
+      "left": {"label": "SEA LEVEL", "value": "1 ATM", "detail": "Normal air pressure around you", "color": "secondary"},
+      "right": {"label": "TRENCH FLOOR", "value": "1,086 ATM", "detail": "Like 50 jumbo jets on your body", "color": "primary"},
+      "narration": "At sea level, you barely notice one atmosphere of pressure. At the trench floor, weight jumps past one thousand atmospheres—enough to instantly crush an ordinary submarine.",
+      "color": "primary",
+      "pause": 0.22
+    },
+    {
+      "type": "timeline_arc",
+      "environment": "solar_horizon",
+      "kicker": "HUMAN EXPLORATION",
+      "title": "ONLY A FEW DARED GO",
+      "steps": [
+        {"step": "1875", "label": "Depth first measured"},
+        {"step": "1960", "label": "Trieste reaches bottom"},
+        {"step": "2012", "label": "James Cameron solo dive"},
+        {"step": "TODAY", "label": "Robotic subs map vents"}
+      ],
+      "narration": "Since the first sounding in 1875, only a handful of humans have ever descended to the very bottom inside thick titanium spheres.",
+      "color": "primary",
+      "pause": 0.22
+    },
+    {
+      "type": "radial_focus",
+      "environment": "mint_blueprint",
+      "kicker": "HOW LIFE SURVIVES",
+      "title": "NO SUN, STILL ALIVE",
+      "core_label": "DEEP\nLIFE",
+      "points": [
+        "Pressure-proof flexible membranes",
+        "Glow-in-the-dark bioluminescence",
+        "Hydrothermal vents replace sunlight"
+      ],
+      "narration": "Even without sunlight, life thrives here—fueled by volcanic vents, chemical energy, and glowing bodies engineered to bend instead of shatter under extreme pressure.",
+      "color": "primary",
+      "pause": 0.22
+    },
+    {
+      "type": "takeaway_grid",
+      "environment": "aurora_sky",
+      "kicker": "FINAL DEPTH",
+      "title": "EARTH'S LAST FRONTIER",
+      "cards": [
+        {"headline": "1,086X PRESSURE", "detail": "Extreme engineering needed just to visit"},
+        {"headline": "ALIEN ECOSYSTEMS", "detail": "Life survives on heat and chemistry alone"},
+        {"headline": "STILL UNEXPLORED", "detail": "Most of the deep seafloor remains unmapped"}
+      ],
+      "narration": "We have sharper maps of Mars than of our own ocean floor—making the deep sea the greatest mystery left on Earth.",
+      "color": "primary",
+      "pause": 0.45
+    }
+  ]
+}
