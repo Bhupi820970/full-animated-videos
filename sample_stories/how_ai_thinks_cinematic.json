@@ -1,0 +1,59 @@
+{
+  "id": "how-ai-actually-works-3d-cinematic",
+  "title": "How AI Actually Works — Inside the Machine",
+  "description": "A fast-paced 3D animated journey inside modern AI: how your question races to a data center, gets split into glowing tokens, flows through neural layers, and predicts the next word in milliseconds.\n\n#ai #3danimation #technology #machinelearning #science #explained",
+  "tags": ["how ai works", "artificial intelligence", "3d animation", "neural networks", "tokens", "machine learning", "technology"],
+  "category": "Computer Science & AI",
+  "render_mode": "cinematic",
+  "voice": "en-US-AndrewNeural",
+  "scenes": [
+    {
+      "narration": "Every time you type a question into your phone, your words vanish for a fraction of a second—and race across fiber-optic cables to a giant building packed with glowing computers.",
+      "image_prompts": [
+        "3D stylized human hand holding a glowing smartphone sending blue light streams into the night sky",
+        "Glowing neon fiber optic data tunnels shooting underground toward a massive futuristic server data center at dusk"
+      ],
+      "pause": 0.16
+    },
+    {
+      "narration": "Inside those racks, there is no tiny brain reading your message like a human does. Instead, the machine immediately slices your sentence into bite-sized pieces called tokens.",
+      "image_prompts": [
+        "Inside a vast dark futuristic data center hallway with rows of illuminated liquid-cooled AI server racks",
+        "Floating translucent 3D glass cubes being sliced by a glowing cyan laser beam into crisp colorful blocks"
+      ],
+      "pause": 0.16
+    },
+    {
+      "narration": "Each glowing piece is transformed into a long list of numbers—placing every idea inside a massive three-dimensional galaxy of meaning, where related concepts float close together.",
+      "image_prompts": [
+        "Glowing 3D holographic stream of floating golden geometric crystals transforming into luminous numeric trails",
+        "Vast breathtaking 3D nebula galaxy made of glowing connected star clusters representing ideas floating in space"
+      ],
+      "pause": 0.16
+    },
+    {
+      "narration": "Next, those signals shoot through layer after layer of interconnected glass bridges. Using attention, every word looks across the entire sentence at once to understand context and intent.",
+      "image_prompts": [
+        "Stunning 3D cutaway of stacked translucent neural network layers firing bright purple and cyan lightning pulses",
+        "Close-up 3D render of glowing golden energy threads linking floating glass orbs inside a vast dark chamber"
+      ],
+      "pause": 0.16
+    },
+    {
+      "narration": "At the very end, the machine scores every possible next word in its massive dictionary. One winner lights up bright emerald, gets added to your sentence, and the entire loop runs again.",
+      "image_prompts": [
+        "Sleek 3D holographic podium of glowing vertical glass bars where the tallest emerald green bar radiates light",
+        "Glowing circular 3D energy loop cycling blue and gold light beams rapidly around a futuristic crystalline core"
+      ],
+      "pause": 0.16
+    },
+    {
+      "narration": "It does not truly think or feel the way you do. It simply calculates the single most likely next piece—millions of times per second—making math feel like magic.",
+      "image_prompts": [
+        "Dramatic wide 3D render of a serene human silhouette looking at a massive glowing holographic universe of light",
+        "Minimalist cinematic 3D render of golden sparks gracefully flowing out of a dark matte glass prism"
+      ],
+      "pause": 0.35
+    }
+  ]
+}

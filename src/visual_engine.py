@@ -363,12 +363,7 @@ class FullAnimatedVideoScene(Scene):
 
     def _header(self, title: str, color: str, kicker: str = "") -> VGroup:
         g = VGroup()
-        y_main = 3.55
-        if kicker:
-            k = _safe_text(kicker.upper(), font_size=18, color="#CBD5E1", weight="NORMAL", max_width=8.0)
-            k.move_to(np.array([0, 4.02, 0]))
-            g.add(k)
-        t = _safe_text(title.upper(), font_size=34, color=color, max_width=13.2).move_to(np.array([0, y_main, 0]))
+        t = _safe_text(title.upper(), font_size=34, color=color, max_width=13.2).move_to(np.array([0, 3.65, 0]))
         u = Line(LEFT * 1.8, RIGHT * 1.8, color=color, stroke_width=3.5).next_to(t, DOWN, buff=0.14)
         g.add(t, u)
         return g
