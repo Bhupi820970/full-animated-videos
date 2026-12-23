@@ -1,3 +1,10 @@
 {
-  "used_topics": []
+  "used_topics": [
+    {
+      "id": "deep-ocean-mariana-trench-demo",
+      "title": "What Actually Happens at the Bottom of the Ocean?",
+      "category": "Earth, Oceans & Weather",
+      "environment": "ocean_depth"
+    }
+  ]
 }
