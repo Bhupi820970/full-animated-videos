@@ -5,6 +5,12 @@
       "title": "What Actually Happens at the Bottom of the Ocean?",
       "category": "Earth, Oceans & Weather",
       "environment": "ocean_depth"
+    },
+    {
+      "id": "how-ai-actually-works-3d-cinematic",
+      "title": "How AI Actually Works \u2014 Inside the Machine",
+      "category": "Computer Science & AI",
+      "render_mode": "cinematic"
     }
   ]
 }
